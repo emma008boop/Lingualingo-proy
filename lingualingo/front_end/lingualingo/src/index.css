@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+    margin: 0%;
+    box-sizing: border-box;
+    scrollbar-width: none;
+}
+body {
+  overflow-x: hidden;
+  background-color: #DDE1E6;
+
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
+:root{
+  --main-color: #273e56;
+  --soft-color: #547792;
+  --ligth-color: #94B4C1;
+  --ligther-color: #DDE1E6;
+  --errors-color: red;
+
+
+}
+@font-face {
+    font-family: 'HomeBanner';
+    src: url(./assets/fonts/Roboto/static/Roboto-Regular.ttf) format("truetype");
+    font-weight: 200;
+}
+@font-face {
+  font-family: 'ButtonsFont';
+  src: url(./assets/fonts/Noto/NotoSans-VariableFont_wdth\,wght.ttf);
+}
+@font-face{
+  font-family: 'TextFont';
+  src: url(./assets/fonts/Roboto/Roboto-VariableFont_wdth\,wght.ttf);
+}
+@font-face{
+  font-family: 'labelFont';
+  src: url(../src/assets/fonts/Raleway/Raleway-Italic-VariableFont_wght.ttf);
+}
+@font-face {
+  font-family: 'Gothic';
+  src: url(./assets/fonts/Gothic/SpecialGothicExpandedOne-Regular.ttf);
+}

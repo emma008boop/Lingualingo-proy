@@ -1,0 +1,146 @@
+.home{
+    width: 100%;
+    min-height: 100dvh;
+
+    background-color: var(--ligther-color);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    z-index: 0;
+
+    overflow: hidden;
+}
+.animatedScrollBackground {
+    position: absolute;
+    inset: 0;  
+    z-index: 0;
+}
+.landscape{
+    background-image: url('../../assets/images/Characters/Landscape/Pitch.png');
+    position: absolute;
+        inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    filter: blur(3px) brightness(0.9);
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center bottom;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+
+    position: relative;
+    z-index: 1;
+
+    width: 88%;
+
+    min-height: 160px;
+}
+.dog{
+    background-image: url('../../assets/images/Characters/Golden/DogWithOutBackGround.png');
+    width: 300px;
+    height: 300px;
+
+    transform: translateX(10px) translateY(-10px);
+
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center bottom;
+}
+.tittle{
+    font-size: 1.4rem;
+    font-family: 'HomeBanner';
+    
+    color: black;
+
+    padding-bottom: 10px;
+}
+.textMobile{
+    color: black;
+
+    display: block;
+
+    font-size: .8rem;
+    font-family: 'TextFont';
+    text-align: center;
+}
+.textDesktop{
+    display: none;
+}
+.homeButton{
+    margin-top: 10px;
+}
+@media (min-width: 768px){
+    .home{
+        flex-direction: row;
+        padding-top: 70px;
+    }
+    .homeBanner{
+        padding-top: 20px;
+
+        width: 90%;
+        height: 350px;
+    }
+    .container{
+        width: 80%;
+        margin-right: 10px;
+    }
+}
+@media (min-width: 1024px){
+    .palmContainer {
+        position: absolute;
+        inset: 0;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+
+    .palm {
+        width: 900px;
+        height: 700px;
+
+        background-image: url('../../assets/images/Characters/Landscape/Palm.png');
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center bottom;
+
+        pointer-events: none;
+    }
+
+        /* posiciones individuales */
+    .palm1 {
+        transform: translateX(-30%) translateY(4%);
+    }
+
+    .palm2 {
+        transform: translateX(30%)  scaleX(-1) translateY(4%);
+    }
+    .container{
+        width: 60%;
+        text-align: center;
+    }
+    .textMobile{
+        display: none;
+    }
+    .textDesktop{
+        display: block;
+
+        font-size: .9rem;
+        font-family: 'TextFont';
+    }
+    .homeButton{
+        margin-top: 30px;
+    }
+}

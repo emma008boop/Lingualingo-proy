@@ -1,0 +1,39 @@
+.labels{
+    font-family: 'TextFont';
+    font-size: 1rem;    
+}
+.inputs{
+    min-width: 320px; 
+    min-height: 40px;
+    box-sizing: border-box;
+
+    box-shadow: 0px 1px 1px #6970779d;
+    border: none;
+
+    color: #2d2f32;
+    font-size: 1rem;
+    font-family: 'labelFont';
+    
+
+    padding-left: 5px;
+    background-color: #f0f2f6;
+}
+.errorMessage{
+    font-family: 'labelFont';
+    color: red;
+}
+@media (min-width: 480px){
+    .inputs{
+        width: 100%;
+    }
+}
+@media (min-width: 1024px){
+    .labels{
+        font-size: .9rem;
+    }
+    .inputs{
+        min-height: 38px;
+        font-size: 0.9rem;
+        padding-left: 4px;
+    }
+}

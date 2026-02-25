@@ -1,0 +1,61 @@
+.wizardButtonNext{
+    min-width: 320px; 
+    height: 30px;
+
+    background-color: var(--main-color); 
+    background-image: linear-gradient(var(--ligth-color) 0 0);
+    background-repeat: no-repeat;
+    background-position: calc(200% - var(--p, 0%)) 100%;
+    background-size: 200% var(--p, 0.2em);
+
+    color: white;
+    font-weight: 300;
+    font-size: .9rem;
+    font-family: 'ButtonsFont';
+    text-decoration: none;
+    border-radius: 20px;
+    
+    transition: 0.3s var(--t, 0s),
+        background-position 0.3s calc(0.3s - var(--t, 0s));
+    border: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+    position: relative;
+    top: 10px;
+    
+    cursor: pointer;
+}
+.wizardButtonNext:hover {
+  --p: 100%;
+  --t: 0.3s;
+  color: black;
+}
+.wizardButtonPrev{
+    min-width: 320px; 
+    height: 30px;
+
+    background-color: transparent;
+    border: 1.5px solid #547792;
+    
+    color: #547792;
+
+    font-weight: 400;
+    font-size: .9rem;
+    font-family: 'ButtonsFont';
+    text-decoration: none;
+    border-radius: 20px;
+
+    position: relative;
+    top: 15px;
+
+    cursor: pointer;
+}
+@media (min-width: 1024px){
+    .wizardButton{
+        min-height: 38px;
+    }
+}

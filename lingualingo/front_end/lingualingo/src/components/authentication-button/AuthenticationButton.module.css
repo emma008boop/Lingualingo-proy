@@ -1,0 +1,27 @@
+.authButton{
+    background-color: var(--main-color);
+    border-radius: 20px;
+    color: white;
+    border: none;
+
+    width: 90%;
+    height: 40px;
+    
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    font-family: 'ButtonsFont';
+
+    position: relative;
+    top: 20px;
+
+    cursor: pointer;
+}
+@media (min-width: 480px){
+    .authButton{
+        width: 60dvw;
+    }
+}
